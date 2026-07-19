@@ -1,0 +1,7 @@
+node_modules
+dist
+.expo
+.expo-shared
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
